@@ -4,7 +4,7 @@ const skillsList = [
     { name: "JavaScript (ES6+)", level: "Advanced", percent: 95 },
     { name: "TypeScript", level: "Advanced", percent: 95 },
     { name: "React.js", level: "Advanced", percent: 95 },
-    { name: "Next.js", level: "Intermediate", percent: 50 },
+    { name: "Next.js", level: "Advanced", percent: 95 },
     { name: "Tailwind CSS", level: "Advanced", percent: 95 },
     { name: "Redux / Context API", level: "Intermediate", percent: 50 },
     { name: "JWT", level: "Beginner", percent: 25 },
@@ -16,6 +16,6 @@ const skillsList = [
     { name: "Vite / Webpack", level: "Intermediate", percent: 50 },
     { name: "UI/UX Principles", level: "Intermediate", percent: 50 },
     { name: "Figma (UI Design)", level: "Beginner", percent: 25 },
-    { name: "Deployment (Vercel / GitHub)", level: "Advanced", percent: 95 },
+    { name: "Deployment (Vercel / GitHub / server)", level: "Intermediate", percent: 50 },
 ];
 export default skillsList;
